@@ -349,7 +349,3 @@ docker compose down -v
 ---
 
 **Author:** Damian Kujawski
-
----
-
-**Author:** Damian Kujawski
